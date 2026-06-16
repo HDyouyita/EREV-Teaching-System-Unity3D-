@@ -40,9 +40,6 @@
 Thumbs.db
 Desktop.ini
 
-# Git
-.gitattributes
-
 # Large files
 *.dll
 *.exe
