@@ -1,0 +1,56 @@
+# Unity
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]eleases/
+[x]64/
+[x]86/
+[Ww]ebGL/
+[Tt]elemetry/
+[Ee]xport/
+[Ll]ogs/
+[Ll]ibrary/
+[Mm]emoryCaptures/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Pp]rojectSettings/Temp*
+[Pp]rojectSettings/UserSettings/*.asset
+[Pp]rojectSettings/ProjectSettings.asset
+
+# Visual Studio
+.vs/
+*.sln
+*.csproj
+*.vcxproj
+*.vcxproj.filters
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# JetBrains Rider
+.idea/
+*.sln.iml
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Git
+.gitattributes
+
+# Large files
+*.dll
+*.exe
+*.pdb
+*.so
+*.dylib
+*.bundle
+*.jsc
+
+# Crash handler
+UnityCrashHandler64.exe
